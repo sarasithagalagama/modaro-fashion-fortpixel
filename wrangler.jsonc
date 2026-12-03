@@ -1,0 +1,8 @@
+{
+  "name": "modaro-fashion-fortpixel",
+  "compatibility_date": "2026-03-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
